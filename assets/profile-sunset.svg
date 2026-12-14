@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="432" viewBox="0 0 1000 432" role="img" aria-labelledby="title desc">
-  <title id="title">German · Backend Engineer</title>
+  <title id="title">Backend Engineer</title>
   <desc id="desc">Scrodinger-code. Backend engineering and information security. A pixel cat wears headphones at a laptop overlooking the city at sunset. Stack: Java, Python, PHP, Spring Boot, Hibernate, FastAPI, PostgreSQL, MongoDB, MySQL, Redis, Docker, Linux.</desc>
   <defs>
     <clipPath id="frame"><rect width="1000" height="432" rx="18"/></clipPath>
@@ -27,7 +27,6 @@
       .stack rect {fill:currentColor;fill-opacity:.07;stroke:currentColor;stroke-opacity:.43}
       text {font-family: Menlo,Consolas,'Liberation Mono',monospace}
       @media (prefers-reduced-motion:no-preference) {
-        .cursor {animation: flash 1.3s steps(2,end) infinite}
         .spark {animation: flash 3s ease-in-out infinite alternate}
         .eyes {animation: blink 5s infinite;transform-origin:0 0}
         @keyframes flash {50% {opacity:.18}}
@@ -237,11 +236,9 @@
   <rect width="1000" height="280" fill="url(#dusk)"/>
   </g>
   <g fill="#ffad54">
-    <text x="54" y="65" font-size="20" font-weight="bold">❯ <tspan fill="#f1b992">~/Scrodinger-code</tspan></text>
-    <text x="49" y="151" fill="#fff1d8" font-size="82" font-weight="bold" letter-spacing="-4">German</text>
-    <rect class="cursor" x="331" y="142" width="40" height="9"/>
-    <text x="54" y="202" font-size="27" font-weight="bold">Backend Engineer</text>
-    <text x="54" y="235" font-size="19" fill="#efcfbc">Information Security &amp; Computer Science</text>
+    <text x="54" y="85" font-size="20" font-weight="bold">❯ <tspan fill="#f1b992">~/Scrodinger-code</tspan></text>
+    <text x="51" y="153" fill="#fff1d8" font-size="48" font-weight="bold" letter-spacing="-2">Backend <tspan fill="#ffad54">Engineer</tspan></text>
+    <text x="54" y="202" font-size="19" fill="#efcfbc">Information Security &amp; Computer Science</text>
   </g>
   <rect x="54" y="282" width="892" height="1" fill="url(#neon)" opacity=".38"/>
   <path d="M54 282h32" stroke="#ffad54" stroke-width="3"/>
